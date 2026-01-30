@@ -1,0 +1,11 @@
+selenium
+opencv-python
+numpy
+pillow
+requests
+beautifulsoup4
+torch
+transformers
+sentencepiece
+accelerate
+webdriver-manager
